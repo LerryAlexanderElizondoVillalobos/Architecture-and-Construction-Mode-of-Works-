@@ -40,6 +40,13 @@ jobs:
         run: python -m pip install --upgrade pip pytest
       - name: Run unit tests
         run: python -m pytest -q
+      - name: Generate 45 HC schematic SVG and DXF
+        run: python -m laev_architectural.spatial_diagram
+      - name: Upload schematic drawings
+        uses: actions/upload-artifact@v4
+        with:
+          name: laev-45hc-schematic-drawings
+          path: outputs/45hc-single-occupant/
       - name: Validate JSON files
         run: |
           python - <<'PY'
