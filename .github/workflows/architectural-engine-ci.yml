@@ -38,6 +38,8 @@ jobs:
           python-version: '3.12'
       - name: Install test runner
         run: python -m pip install --upgrade pip pytest
+      - name: Install engine package
+        run: python -m pip install -e .
       - name: Run unit tests
         run: python -m pytest -q
       - name: Generate 45 HC schematic SVG and DXF
