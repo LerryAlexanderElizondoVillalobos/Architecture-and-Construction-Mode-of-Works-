@@ -1,0 +1,223 @@
+{
+  "schema_version": "0.1.0",
+  "project": {
+    "name": "45HC Single-Occupant Container Apartment",
+    "description": "One-level single-occupant apartment in a 45 ft High Cube steel shipping container, with an attached outdoor terrace.",
+    "units": "m"
+  },
+  "building": {
+    "type": "single-occupant container apartment",
+    "levels": 1,
+    "site_area_m2": null,
+    "gross_floor_area_m2": 31.88,
+    "orientation": null,
+    "container": {
+      "model": "45 ft High Cube (45 HC), dry steel container",
+      "external_dimensions_m": {
+        "length": 13.716,
+        "width": 2.438,
+        "height": 2.896
+      },
+      "internal_reference_dimensions_m": {
+        "length": 13.556,
+        "width": 2.352,
+        "height": 2.698
+      },
+      "internal_volume_m3": 86,
+      "dimension_status": "reference_only_verify_actual_serial_and_manufacturer",
+      "reference": "Hapag-Lloyd 45 ft High Cube specification"
+    }
+  },
+  "spaces": [
+    {
+      "name": "Living area",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "public",
+      "priority": "required",
+      "notes": "Compact lounge for one occupant; directly connected to kitchen and terrace."
+    },
+    {
+      "name": "Kitchen",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "service",
+      "priority": "required",
+      "notes": "Single-wall linear kitchen with sink, cooktop, refrigerator and overhead storage."
+    },
+    {
+      "name": "Dining counter",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "public",
+      "priority": "preferred",
+      "notes": "Integrated counter for one or two people; avoid obstructing the main circulation."
+    },
+    {
+      "name": "Bedroom",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "private",
+      "priority": "required",
+      "notes": "Matrimonial bed, nominal mattress planning size 1.40 x 1.90 m; confirm locally available mattress size before detailed design."
+    },
+    {
+      "name": "Full bathroom",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "service",
+      "priority": "required",
+      "notes": "Shower, toilet and washbasin. Preliminary shared-access / two-door bathroom concept between social and bedroom zones; verify privacy and door clearances."
+    },
+    {
+      "name": "Laundry and utility closet",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "service",
+      "priority": "preferred",
+      "notes": "Compact washer provision, cleaning storage and accessible service connections; may be integrated into the bathroom service core if clearances allow."
+    },
+    {
+      "name": "Wardrobe and general storage",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "private",
+      "priority": "preferred",
+      "notes": "Shallow built-in storage; protect bed access and usable circulation width."
+    },
+    {
+      "name": "Attached terrace",
+      "quantity": 1,
+      "area_m2": 4.8,
+      "zone": "outdoor",
+      "priority": "required",
+      "notes": "Preliminary target 2.40 x 2.00 m, outside the container's enclosed floor area, directly accessible from living area through a structurally framed opening."
+    },
+    {
+      "name": "Main circulation",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "circulation",
+      "priority": "required",
+      "notes": "Continuous, unobstructed route from entrance to living, bathroom and bedroom."
+    }
+  ],
+  "constraints": [
+    {
+      "type": "container_envelope",
+      "description": "All enclosed rooms and fixed equipment must fit within the verified internal envelope of the selected 45 HC container after insulation, service cavities and interior linings.",
+      "priority": "required",
+      "spaces": [
+        "Living area",
+        "Kitchen",
+        "Bedroom",
+        "Full bathroom",
+        "Laundry and utility closet",
+        "Wardrobe and general storage"
+      ]
+    },
+    {
+      "type": "adjacency",
+      "description": "Living area must connect directly to the attached terrace.",
+      "priority": "required",
+      "spaces": [
+        "Living area",
+        "Attached terrace"
+      ]
+    },
+    {
+      "type": "adjacency",
+      "description": "Kitchen must be integrated with or immediately adjacent to living and dining.",
+      "priority": "required",
+      "spaces": [
+        "Kitchen",
+        "Living area",
+        "Dining counter"
+      ]
+    },
+    {
+      "type": "adjacency",
+      "description": "Bedroom must have convenient access to the full bathroom without crossing the kitchen work zone.",
+      "priority": "required",
+      "spaces": [
+        "Bedroom",
+        "Full bathroom"
+      ]
+    },
+    {
+      "type": "privacy",
+      "description": "Bedroom must be visually separated from the public living and kitchen area.",
+      "priority": "required",
+      "spaces": [
+        "Bedroom",
+        "Living area",
+        "Kitchen"
+      ]
+    },
+    {
+      "type": "circulation",
+      "description": "Do not place furniture, appliances or door swings in the primary circulation path.",
+      "priority": "required",
+      "spaces": [
+        "Main circulation"
+      ]
+    },
+    {
+      "type": "structure",
+      "description": "Any new door, window or terrace opening in the container shell requires a structural design for reinforcement before cutting.",
+      "priority": "required",
+      "spaces": [
+        "Attached terrace"
+      ]
+    },
+    {
+      "type": "environmental",
+      "description": "Provide cross-ventilation where feasible, controlled daylight, rain protection, thermal insulation and condensation control appropriate to the site climate.",
+      "priority": "required",
+      "spaces": [
+        "Living area",
+        "Bedroom",
+        "Full bathroom",
+        "Kitchen"
+      ]
+    },
+    {
+      "type": "services",
+      "description": "Group wet services where feasible to reduce plumbing runs and simplify maintenance.",
+      "priority": "preferred",
+      "spaces": [
+        "Kitchen",
+        "Full bathroom",
+        "Laundry and utility closet"
+      ]
+    },
+    {
+      "type": "accessibility",
+      "description": "Check entrance threshold, door clear widths, bathroom clearances and circulation against the applicable local requirements.",
+      "priority": "required",
+      "spaces": [
+        "Main circulation",
+        "Full bathroom"
+      ]
+    }
+  ],
+  "assumptions": [
+    "The 45 HC reference dimensions are 13.716 x 2.438 x 2.896 m externally and approximately 13.556 x 2.352 x 2.698 m internally; actual dimensions vary by manufacturer, age and model and must be field-verified.",
+    "The nominal enclosed gross floor area calculated from reference internal dimensions is approximately 31.88 m2 before interior build-up.",
+    "The terrace is attached outside the container footprint and is not deducted from enclosed container floor area.",
+    "The preliminary terrace target is 4.8 m2 (2.40 x 2.00 m), subject to site, access, roof and structural design.",
+    "A matrimonial mattress is provisionally represented as 1.40 x 1.90 m; verify the actual mattress selected.",
+    "No site dimensions, orientation, foundation, access side, utility connection points or local permit conditions have been provided.",
+    "The initial room zoning is a design hypothesis. The spatial planner must compare feasible alternatives rather than assume fixed partition positions.",
+    "The container's original frame, corner posts, rails and floor condition must be inspected before adaptive-reuse design."
+  ],
+  "open_questions": [
+    "Which exact 45 HC container will be purchased, and can its serial number and manufacturer drawing be obtained?",
+    "Where is the site, and what are its surveyed dimensions, slope, soil conditions and north orientation?",
+    "Which short end or long side should contain the main entrance?",
+    "Should the terrace be covered, uncovered or partially covered?",
+    "Where are potable water, sewer/septic, electricity and stormwater connections?",
+    "Is the container intended to remain transportable, or can it be permanently modified and founded?",
+    "What local building, fire, sanitation, electrical and accessibility approvals apply?"
+  ]
+}
