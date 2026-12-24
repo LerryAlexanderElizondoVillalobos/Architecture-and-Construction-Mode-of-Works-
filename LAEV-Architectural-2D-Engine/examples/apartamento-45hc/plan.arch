@@ -1,0 +1,22 @@
+plan "LAEV Apartment 45 HC" {
+  units mm
+  grid 50
+  paper A3 landscape
+  north up
+  dims auto all
+
+  # Provisional clear envelope after insulation and interior lining.
+  # Verify actual container measurements before design development.
+  room id=access at (0,0) size 2200x2150 label "Acceso y servicios" uses entry
+  room id=social at (2200,0) size 5000x2150 label "Sala cocina comedor" uses living
+  room id=bath at (7200,0) size 2300x2150 label "Bano completo" uses bath
+  room id=bedroom at (9500,0) size 3800x2150 label "Dormitorio matrimonial" uses bedroom
+
+  # Terrace is an outdoor surface, not an interior room.
+  outdoor id=terrace patio at (3500,2150) size 2400x2000 label "Terraza integrada"
+
+  walls from rooms exterior 100 partition 100
+
+  # Proposed connection from the social zone to the terrace.
+  door sliding on social.bottom at center width 1600
+}
