@@ -43,16 +43,22 @@ These are published reference dimensions, not as-built measurements. Container s
 | Attached terrace | 1 | Preliminary target 2.40 x 2.00 m = 4.80 m² |
 | Main circulation | 1 | Continuous and unobstructed |
 
-## 4. Initial zoning hypothesis
+## 4. Initial spatial layout hypothesis
 
-Use a longitudinal organization along the container's long axis:
+Use a longitudinal organization along the container's long axis. For the first geometry experiment, assume a post-lining clear envelope near 13.30 m long x 2.15 m wide. This is a conservative modeling target only; calculate it from the measured shell and selected insulation/lining build-up.
 
-- **Social zone:** living, kitchen and dining counter; place the terrace connection here.
-- **Service zone:** bathroom and, if clearances permit, laundry/utility storage. Keep wet services grouped.
-- **Private zone:** enclosed bedroom with matrimonial bed and wardrobe.
-- **Transition/storage:** entry, coat/shoe storage and circulation, positioned only after testing access and door-swing geometry.
+| Longitudinal band | Preliminary length | Planning intent |
+|---|---:|---|
+| Social zone | 5.00 m | Living + linear kitchen + dining counter; terrace opening on the long side |
+| Service zone | 2.30 m | Bathroom niche approx. 1.25 m wide, with a separate bypass/circulation strip targeted near 0.90 m |
+| Private zone | 3.80 m | Bedroom with matrimonial bed and shallow storage |
+| Entry / utility / storage | 2.20 m | Entry transition, laundry closet and general storage |
 
-The spatial planner must generate and compare at least two feasible arrangements. A shared-access bathroom between social and private zones is one candidate, not a fixed decision. Do not accept a plan that forces passage through the shower area, compromises bedroom privacy, or leaves inadequate clearances.
+The bands total 13.30 m before internal partition thickness adjustments. They are starting parameters for the planner, not final room dimensions. The service-core arrangement must be geometrically tested: the bathroom should be accessible from circulation, and the route to the bedroom must not pass through the shower or wet area. If the 1.25 m bathroom width or 0.90 m bypass cannot meet fixture and local clearance requirements, the planner must flag the conflict and propose alternatives rather than silently shrink clearances.
+
+The attached terrace target is 2.40 x 2.00 m (4.80 m²), outside the container footprint, adjacent to the social zone. The side opening must be treated as a structural intervention requiring an engineered frame.
+
+The spatial planner must generate and compare at least two feasible arrangements. Do not accept a plan that compromises bedroom privacy, door operation, fixture access, or clear circulation.
 
 ## 5. Mandatory design constraints
 
