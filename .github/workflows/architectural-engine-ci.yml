@@ -20,7 +20,7 @@ on:
   workflow_dispatch:
     inputs:
       architectural_description:
-        description: 'Optional architectural description (input capture only in this bootstrap)'
+        description: 'Optional architectural description (captured as input in this bootstrap)'
         required: false
         type: string
 
@@ -50,14 +50,14 @@ jobs:
               print(f'Valid JSON: {path}')
           PY
       - name: Capture supplied description
-        if: \u0024{{ github.event_name == 'workflow_dispatch' && inputs.architectural_description != '' }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.architectural_description != '' }}
         env:
-          ARCHITECTURAL_DESCRIPTION: \u0024{{ inputs.architectural_description }}
+          ARCHITECTURAL_DESCRIPTION: ${{ inputs.architectural_description }}
         run: |
           mkdir -p workflow-input
-          printf '%s\\n' "$ARCHITECTURAL_DESCRIPTION" > workflow-input/architectural-description.txt
+          printf '%s\n' "$ARCHITECTURAL_DESCRIPTION" > workflow-input/architectural-description.txt
       - name: Upload request artifact
-        if: \u0024{{ github.event_name == 'workflow_dispatch' && inputs.architectural_description != '' }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.architectural_description != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: architectural-request
