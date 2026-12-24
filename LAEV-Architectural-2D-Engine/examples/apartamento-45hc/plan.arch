@@ -18,5 +18,5 @@ plan "LAEV Apartment 45 HC" {
   walls from rooms exterior 100 partition 100
 
   # Proposed connection from the social zone to the terrace.
-  door sliding on social.bottom at center width 1600 slide both
+  door sliding on social.bottom at center width 1600
 }
