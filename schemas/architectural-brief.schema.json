@@ -77,6 +77,84 @@
             "string",
             "null"
           ]
+        },
+        "container": {
+          "type": "object",
+          "description": "Reference geometry for a shipping-container building; verify against the exact unit before construction.",
+          "required": [
+            "model",
+            "external_dimensions_m",
+            "internal_reference_dimensions_m",
+            "dimension_status"
+          ],
+          "properties": {
+            "model": {
+              "type": "string"
+            },
+            "external_dimensions_m": {
+              "type": "object",
+              "required": [
+                "length",
+                "width",
+                "height"
+              ],
+              "properties": {
+                "length": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "width": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              },
+              "additionalProperties": false
+            },
+            "internal_reference_dimensions_m": {
+              "type": "object",
+              "required": [
+                "length",
+                "width",
+                "height"
+              ],
+              "properties": {
+                "length": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "width": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              },
+              "additionalProperties": false
+            },
+            "internal_volume_m3": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "exclusiveMinimum": 0
+            },
+            "dimension_status": {
+              "type": "string"
+            },
+            "reference": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
         }
       },
       "additionalProperties": false
