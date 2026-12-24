@@ -4,38 +4,35 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "LAEV-Architectural-2D-Engine/**/*.arch"
+      - "LAEV-Architectural-2D-Engine/**"
       - ".github/workflows/laev-architectural-plan.yml"
 
 permissions:
   contents: read
 
 jobs:
-  compile-floor-plans:
-    name: Validate and export architectural plans
+  generate-floor-plan:
+    name: Generate visible 2D floor plan
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          node-version: 20
+          python-version: "3.12"
 
-      - name: Validate ArchLang source
+      - name: Install export dependencies
         run: |
-          npx --yes @chanmeng666/archlang validate LAEV-Architectural-2D-Engine/examples/apartamento-45hc/plan.arch --strict --json
+          python -m pip install --upgrade pip
+          python -m pip install cairosvg reportlab
 
-      - name: Compile SVG, PDF, PNG and DXF
+      - name: Generate SVG, PNG, PDF and DXF
         run: |
-          set -euo pipefail
-          SOURCE="LAEV-Architectural-2D-Engine/examples/apartamento-45hc/plan.arch"
-          OUT="dist/apartamento-45hc"
-          mkdir -p "$OUT"
-          for FORMAT in svg pdf png dxf; do
-            npx --yes @chanmeng666/archlang compile "$SOURCE" -f "$FORMAT" -o "$OUT/apartamento-45hc.$FORMAT"
-          done
+          python LAEV-Architectural-2D-Engine/tools/generate_floorplan.py
+          test -s dist/apartamento-45hc/apartamento-45hc.svg
+          test -s dist/apartamento-45hc/apartamento-45hc.dxf
 
       - name: Upload generated plan files
         uses: actions/upload-artifact@v4
