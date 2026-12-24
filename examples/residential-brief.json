@@ -1,0 +1,98 @@
+{
+  "schema_version": "0.1.0",
+  "project": {
+    "name": "Example family house",
+    "description": "Illustrative schema example",
+    "units": "m"
+  },
+  "building": {
+    "type": "single-family residence",
+    "levels": 1,
+    "site_area_m2": null,
+    "gross_floor_area_m2": 120,
+    "orientation": null
+  },
+  "spaces": [
+    {
+      "name": "Primary bedroom",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "private",
+      "priority": "required"
+    },
+    {
+      "name": "Secondary bedroom",
+      "quantity": 2,
+      "area_m2": null,
+      "zone": "private",
+      "priority": "required"
+    },
+    {
+      "name": "Bathroom",
+      "quantity": 2,
+      "area_m2": null,
+      "zone": "service",
+      "priority": "required"
+    },
+    {
+      "name": "Living and dining",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "public",
+      "priority": "required"
+    },
+    {
+      "name": "Kitchen",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "service",
+      "priority": "required"
+    },
+    {
+      "name": "Laundry",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "service",
+      "priority": "preferred"
+    },
+    {
+      "name": "Terrace",
+      "quantity": 1,
+      "area_m2": null,
+      "zone": "outdoor",
+      "priority": "preferred"
+    },
+    {
+      "name": "Parking",
+      "quantity": 2,
+      "area_m2": null,
+      "zone": "outdoor",
+      "priority": "required"
+    }
+  ],
+  "constraints": [
+    {
+      "type": "adjacency",
+      "description": "Living and dining should connect directly to the rear terrace.",
+      "priority": "required",
+      "spaces": [
+        "Living and dining",
+        "Terrace"
+      ]
+    },
+    {
+      "type": "adjacency",
+      "description": "Primary bedroom should connect to a private bathroom.",
+      "priority": "required",
+      "spaces": [
+        "Primary bedroom",
+        "Bathroom"
+      ]
+    }
+  ],
+  "assumptions": [],
+  "open_questions": [
+    "What are the site dimensions and access side?",
+    "What is the north orientation?"
+  ]
+}
