@@ -1,0 +1,58 @@
+{
+  "project_id": "LAEV-CNT-45HC-001",
+  "revision": "0.1.0",
+  "decisions": {
+    "main_access": "original_cargo_doors_at_short_end",
+    "terrace": "attached_partially_covered",
+    "terrace_connection": "sliding_glass_door_from_social_zone",
+    "windows": "side_windows_plus_sliding_terrace_door",
+    "levels": 1,
+    "occupant_count": 1,
+    "bed": "matrimonial"
+  },
+  "planning_envelope_m": {
+    "internal_length_reference": 13.556,
+    "internal_width_reference": 2.352,
+    "modeled_clear_length": 13.3,
+    "modeled_clear_width": 2.15,
+    "note": "Clear dimensions are provisional allowances for insulation and lining. Verify the actual container and assemblies."
+  },
+  "longitudinal_zones": [
+    {
+      "id": "entry_utility",
+      "name": "Entry / utility / storage",
+      "start_m": 0,
+      "length_m": 2.2,
+      "order_from_original_doors": 1
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "start_m": 2.2,
+      "length_m": 3.8,
+      "order_from_original_doors": 2
+    },
+    {
+      "id": "service",
+      "name": "Bathroom / service core",
+      "start_m": 6,
+      "length_m": 2.3,
+      "order_from_original_doors": 3
+    },
+    {
+      "id": "social",
+      "name": "Living / kitchen / dining",
+      "start_m": 8.3,
+      "length_m": 5,
+      "order_from_original_doors": 4
+    }
+  ],
+  "terrace": {
+    "width_m": 2.4,
+    "projection_m": 2,
+    "area_m2": 4.8,
+    "cover": "partial",
+    "location": "adjacent_to_social_zone"
+  },
+  "drawing_status": "schematic_zoning_only_not_a_resolved_floor_plan"
+}
