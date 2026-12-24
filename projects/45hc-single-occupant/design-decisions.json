@@ -26,24 +26,24 @@
       "order_from_original_doors": 1
     },
     {
-      "id": "bedroom",
-      "name": "Bedroom",
+      "id": "social",
+      "name": "Living / kitchen / dining",
       "start_m": 2.2,
-      "length_m": 3.8,
+      "length_m": 5,
       "order_from_original_doors": 2
     },
     {
       "id": "service",
       "name": "Bathroom / service core",
-      "start_m": 6,
+      "start_m": 7.2,
       "length_m": 2.3,
       "order_from_original_doors": 3
     },
     {
-      "id": "social",
-      "name": "Living / kitchen / dining",
-      "start_m": 8.3,
-      "length_m": 5,
+      "id": "bedroom",
+      "name": "Bedroom",
+      "start_m": 9.5,
+      "length_m": 3.8,
       "order_from_original_doors": 4
     }
   ],
