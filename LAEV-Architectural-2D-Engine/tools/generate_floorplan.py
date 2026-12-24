@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a simple, dependency-light 2D concept plan for the LAEV 45HC apartment."""
+"""Generate a simple, dependency-light 2D concept plan for the LAEV 45HC apartment. SVG is the guaranteed baseline output."""
 from pathlib import Path
 import math
 
